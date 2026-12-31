@@ -162,3 +162,6 @@ Review and download the generated schema mapping and validation outputs, if avai
 ### 4. Output Demo
 
 View the schema matching results, validation information and reconstructed dataset through the application interface.
+### 🎥 Project Demonstration Video
+
+[▶ Watch the AI-Powered Self-Healing Schema Intelligence Platform Demo](Media/output.mp4)
